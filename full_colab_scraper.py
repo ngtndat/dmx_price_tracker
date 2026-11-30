@@ -1089,7 +1089,7 @@ def scrape_fpt(url="https://fptshop.com.vn/may-loc-khong-khi/lg"):
 # ==============================================================================
 # 6. CAO THIEN PHAT SCRAPER (CTP)
 # ==============================================================================
-def scrape_ctp(url="https://caothienphat.com/danhmuc/thiet-bi-gia-dinh/may-loc-khong-khi/?_brand=lg"):
+def scrape_ctp(url="https://caothienphat.com/danhmuc/thiet-bi-gia-dinh/may-loc-khong-khi/may-loc-khong-khi-lg/"):
     global FPT_PROXIES
     print(f"\n--- 6. CÀO CAO THIÊN PHÁT (CTP) ---")
     
@@ -1577,7 +1577,7 @@ def run_scraper_job(gc, next_run_str=None):
         (scrape_nk, "https://www.nguyenkim.com/may-loc-khong-khi-lg"),
         (scrape_cps, "https://cellphones.com.vn/nha-thong-minh/may-loc-khong-khi/lg.html"),
         (scrape_fpt, "https://fptshop.com.vn/may-loc-khong-khi/lg"),
-        (scrape_ctp, "https://caothienphat.com/danhmuc/thiet-bi-gia-dinh/may-loc-khong-khi/?_brand=lg"),
+        (scrape_ctp, "https://caothienphat.com/danhmuc/thiet-bi-gia-dinh/may-loc-khong-khi/may-loc-khong-khi-lg/"),
         (scrape_mediamart, "https://mediamart.vn/may-loc-khong-khi-lg?a=5585"),
         (scrape_hc, "https://hc.com.vn/ords/cat/loc-khong-khi/lg"),
         # Máy hút ẩm
